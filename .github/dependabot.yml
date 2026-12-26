@@ -12,6 +12,8 @@ updates:
     groups:
       minor-and-patch:
         update-types: [minor, patch]
+      major:
+        update-types: [major]
       security:
         applies-to: security-updates
         patterns: ["*"]
