@@ -1,0 +1,27 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: monthly
+    # 避开刚发布就出问题或被投毒的版本；安全更新不受此限制
+    cooldown:
+      default-days: 7
+    commit-message:
+      prefix: "📦️ chore"
+    groups:
+      minor-and-patch:
+        update-types: [minor, patch]
+      security:
+        applies-to: security-updates
+        patterns: ["*"]
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    commit-message:
+      prefix: "📦️ chore"
+    groups:
+      actions:
+        patterns: ["*"]

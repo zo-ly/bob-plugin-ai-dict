@@ -22,4 +22,6 @@ Bob 翻译插件：调用 OpenAI 兼容接口，单词走词典结构（`toDict`
 
 ## 发版
 
-`npm run release` / `scripts/release.sh` 会提交、打 tag 并推送 main 和 tag，推送 `v*` tag 会触发 `release.yml` 发布。这些都由用户手工执行：agent 可以在本地准备好（改版本、提交需用户同意），把要运行的命令交给用户，不要自己运行发版脚本或推送 main / tag。
+推送 `v*` tag 会触发 `release.yml` 发布，用户的 Bob 会收到更新。发版（`npm run release` / `scripts/release.sh`、打 tag、推 tag）只由用户手工执行，agent 准备好后把命令交给用户。
+
+推送 main 只跑 CI，不会发版，按全局约定执行。Dependabot 的 npm 小版本、补丁和安全更新在 CI 通过后自动合并到 main。
