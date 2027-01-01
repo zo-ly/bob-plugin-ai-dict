@@ -15,7 +15,7 @@
     "release": "bash scripts/release.sh"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.11",
+    "@biomejs/biome": "^2.6.12",
     "@bob-translate/types": "^1.2.0",
     "esbuild": "^0.28.2",
     "typescript": "^7.1.2",
